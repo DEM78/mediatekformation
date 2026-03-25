@@ -1,0 +1,46 @@
+{% extends "baseadmin.html.twig" %}
+
+{% block body %}
+    <div class="d-flex justify-content-between align-items-center mt-2 mb-3">
+        <h2 class="mb-0">Gestion des catégories</h2>
+    </div>
+
+    <div class="row mb-4">
+        <div class="col-md-6">
+            <h3>Ajouter une catégorie</h3>
+            {{ form_start(form) }}
+                {{ form_errors(form) }}
+                {{ form_row(form.name) }}
+                {{ form_row(form.submit) }}
+            {{ form_end(form) }}
+        </div>
+    </div>
+
+    <table class="table table-striped" aria-label="Gestion des catégories" summary="Liste des catégories du back office avec le nombre de formations liées et l'action de suppression.">
+        <thead>
+            <tr>
+                <th scope="col">Catégorie</th>
+                <th scope="col" class="text-center">Nombre de formations</th>
+                <th scope="col" class="text-center">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for categorie in categories %}
+                <tr class="align-middle">
+                    <td>{{ categorie.name }}</td>
+                    <td class="text-center">{{ categorie.formations|length }}</td>
+                    <td class="text-center">
+                        <form method="post" action="{{ path('admin.categories.suppr', {id: categorie.id}) }}" onsubmit="return confirm('Êtes-vous sûr de vouloir supprimer cette catégorie ?');">
+                            <input type="hidden" name="_token" value="{{ csrf_token('delete' ~ categorie.id) }}">
+                            <button class="btn btn-danger btn-sm" {% if categorie.formations|length > 0 %}disabled title="Impossible de supprimer une catégorie rattachée à des formations"{% endif %}>Supprimer</button>
+                        </form>
+                    </td>
+                </tr>
+            {% else %}
+                <tr>
+                    <td colspan="3" class="text-center">Aucune catégorie trouvée.</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}

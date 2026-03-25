@@ -1,0 +1,55 @@
+Mission 1 :
+
+Tache 1 /
+- Ce qui a ete fait : creation du front office du site avec la page d'accueil, la presentation generale, le menu et les premieres pages de consultation.
+- Screen : oui, 1 seul screen de la page d'accueil suffit.
+
+Tache 2 /
+- Ce qui a ete fait : mise en place de la consultation des formations et playlists avec listes, details, tris, filtres et page CGU.
+- Screen : oui, 1 seul screen d'une liste ou d'une page detail suffit. Le reste peut etre explique en quelques lignes.
+
+Mission 2 :
+
+Tache 1 /
+- Ce qui a ete fait : mise en place du back office des formations avec ajout, modification, suppression, tris, filtres et controles de saisie.
+- Screen : oui, 1 seul screen de la liste admin ou du formulaire suffit.
+
+Tache 2 /
+- Ce qui a ete fait : mise en place du back office des playlists avec ajout, modification, suppression conditionnelle, tris et filtres.
+- Screen : oui, 1 seul screen de la page admin playlists suffit.
+
+Tache 3 /
+- Ce qui a ete fait : mise en place de la gestion des categories avec ajout direct et suppression conditionnelle.
+- Screen : oui, 1 seul screen de la page admin categories suffit.
+
+Tache 4 /
+- Ce qui a ete fait : ajout de l'authentification administrateur, de la page de connexion et du lien de deconnexion.
+- Screen : oui, 1 screen de la connexion suffit. Un deuxieme est facultatif si tu veux montrer le back office connecte.
+
+Mission 3 :
+
+Tache 1 /
+- Ce qui a ete fait : ajout de tests unitaires, d'integration et fonctionnels, avec execution de la suite PHPUnit.
+- Screen : oui, 1 seul screen global du resultat PHPUnit suffit.
+
+Tache 2 /
+- Ce qui a ete fait : preparation de la documentation technique a partir du code du projet.
+- Screen : non si elle n'est pas encore generee. Oui, 1 seul screen si la documentation finale existe.
+
+Tache 3 /
+- Ce qui a ete fait : cette partie se realise hors code avec une video de demonstration du front office et du back office.
+- Screen : oui, 1 seul screen de la video ou du logiciel d'enregistrement suffit.
+
+Mission 4 :
+
+Tache 1 /
+- Ce qui a ete fait : preparation du projet pour le deploiement avec configuration, documentation et essais de mise en ligne.
+- Screen : non si le deploiement final n'est pas valide. Une courte explication suffit.
+
+Tache 2 /
+- Ce qui a ete fait : ajout des scripts de sauvegarde et de restauration de la base de donnees.
+- Screen : oui, 1 seul screen de la tache planifiee ou du script suffit.
+
+Tache 3 /
+- Ce qui a ete fait : ajout d'un workflow GitHub Actions pour lancer automatiquement les tests a chaque push.
+- Screen : oui, 1 seul screen de l'onglet Actions GitHub ou du workflow suffit.

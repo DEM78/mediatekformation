@@ -1,0 +1,33 @@
+{% extends "base.html.twig" %}
+
+{% block top %}
+    <div class="container">
+        <div class="text-left">
+            <img src="{{ app.request.getBasePath() ~ '/banniere.jpg' }}" alt="Bannière Mediatek Formation">
+        </div>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light mb-3">
+            <div class="collapse navbar-collapse" id="navbarAdmin">
+                <ul class="navbar-nav mr-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ path('accueil') }}">Front office</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ path('admin.formations') }}">Admin formations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ path('admin.playlists') }}">Admin playlists</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ path('admin.categories') }}">Admin catégories</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        {% for message in app.flashes('success') %}
+            <div class="alert alert-success mt-3">{{ message }}</div>
+        {% endfor %}
+        {% for message in app.flashes('warning') %}
+            <div class="alert alert-warning mt-3">{{ message }}</div>
+        {% endfor %}
+    </div>
+{% endblock %}
